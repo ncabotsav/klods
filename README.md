@@ -2,7 +2,7 @@
 
 Notices de montage LEGO® en 3D, étape par étape. Tape le numéro de ton set : chaque étape s'affiche en 3D, avec les pièces à prendre.
 
-En ligne sur [klods.app](https://klods.app/). Le code reste ici, sur GitHub.
+En ligne sur [klods.app](https://klods.app/).
 
 ## Stack
 
